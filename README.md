@@ -22,19 +22,6 @@ A web-based E-Learning System developed using JSP, Servlets, JDBC, MySQL, and Ap
 - Apache Tomcat
 - HTML, CSS
 
-## Screenshots
-
-### Login Page
-![Login](screenshots/login.png)
-
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
-
-### Upload Material
-![Upload](screenshots/upload.png)
-
-### View Materials
-![Materials](screenshots/materials.png)
 
 ## Setup
 
